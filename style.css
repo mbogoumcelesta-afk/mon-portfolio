@@ -1,0 +1,624 @@
+ 
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ===== STYLES GLOBAUX (Design Apple) ===== */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; /* Changement de police pour le texte : utilisation de Google Font Inter */
+            color:   #ffffff;
+            background: linear-gradient(135deg, #020617, #020617, #0F172A); 
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+/* Pour tous les titres (h1, h2, h3...) */
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700; /* Style gras pour les titres */
+}
+
+/* Pour le texte normal (paragraphes, listes...) */
+p, li, body {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400; /* Style normal */
+    line-height: 1.6; /* Améliore la lisibilité */
+}
+        /* ===== HEADER / NAVIGATION ===== */
+        header {
+            background-color:  (135deg, #020617, #020617, #0F172A); 
+            border-bottom: 1px solid #4003f893;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(20px);
+            background-color: (135deg, #020617, #020617, #0F172A); 
+           /* border-top: 1px solid #fdfdfd; */
+        }
+
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* TODO MARDI CSS : Vérifier que c'est du flexbox correct */
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            /* TODO MARDI CSS : Vérifier que c'est du flexbox avec gap */
+        }
+
+        .nav-links a {
+            color:  #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {background:#0191ff;
+            opacity: 0.6; /* Effet hover sur les liens de navigation */
+            color: rgb(255, 255, 255);
+        }
+    
+
+
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background-color: (135deg, #020617, #020617, #0F172A); 
+            color: #ffffff;
+            padding: 120px 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            font-family: 'Poppins', sans-serif; /* Changement de police pour les titres : utilisation de Google Font Poppins */
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color:  #ffffff;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: (135deg, #020617, #020617, #0F172A); /* Changement de palette de couleurs : remplacement du bleu par du violet */
+            color: rgb(255, 255, 255);
+            padding: 14px 32px;
+            border-radius: 980px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            font-size: 1.05rem;
+        }
+
+        .cta-button:hover {
+            background:#0191ff;
+            background-color: (135deg, #020617, #020617, #0F172A);  /* Hover avec couleur plus claire */
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about {
+            background-color: (135deg, #020617, #020617, #0F172A); 
+            padding: 120px 0;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 60px;
+            text-align: center;
+            letter-spacing: -0.5px;
+            font-family: 'Poppins', sans-serif; /* Police pour les titres de section */
+        }
+
+        .about-content {
+            /* display: flex; */
+            /* gap: 60px; */
+            /* align-items: center; */
+            /* TODO MARDI CSS : Vérifier que c'est du flexbox avec gap */
+        }
+
+        .about-image {
+            /* flex: 1; */
+            float: left;
+            margin-right: 60px;
+            /* TODO MARDI CSS : Ajouter min-height: 400px; */
+        }
+
+        .about-image img {
+            width: 10cm;
+            height: 12cm;
+            border-radius: 20px;
+            display: block;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            color:  #ffffff;
+            margin-bottom: 24px;
+            letter-spacing: -0.5px;
+            font-family: 'Poppins', sans-serif; /* Police pour les sous-titres */
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color:  #ffffff;
+            margin-bottom: 24px;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        /* ===== SKILLS SECTION ===== */
+        .skills {
+            background-color:  (135deg, #020617, #020617, #0F172A); 
+            padding: 120px 0;
+        }
+
+        .skills-grid {
+            display: flex;
+            gap: 40px;
+            margin-top: 60px;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            /* TODO MARDI CSS : Vérifier que c'est du flexbox avec gap */
+        }
+
+        .skill-card {
+            background: (135deg, #020617, #020617, #0F172A); 
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            flex: 1;
+            min-width: 250px;
+            transition: all 0.3s;
+        }
+
+        .skill-card:hover {
+            background: #0191ff;
+            transform: translateY(-8px); /* Effet hover sur les cartes de compétences */
+        }
+
+        .skill-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            display: block;
+            transition: transform 0.3s;
+
+        }
+.skill-card:hover .skill-icon i {
+    transform: scale(1.2);
+    color:#ffffff
+        }
+        .skill-card h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color:  #ffffff;
+            margin-bottom: 12px;
+            font-family: 'Poppins', sans-serif; /* Police pour les titres de compétences */
+        }
+
+        .skill-card p {
+            color:  #ffffff;;
+            font-size: 1rem;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        /* ===== PROJECTS SECTION ===== */
+        .projects {
+            background-color:  (135deg, #020617, #020617, #0F172A); 
+            padding: 120px 0;
+        }
+
+        .projects-grid {
+            display: flex;
+            gap: 40px;
+            margin-top: 60px;
+            flex-direction: column;
+            /* TODO MARDI CSS : Vérifier la structure (colonnes empilées) */
+        }
+
+        .project-card {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            padding: 40px;
+            background: (135deg, #020617, #020617, #0F172A); 
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+
+        .project-card:first-child {
+            margin-left: 40px;
+            gap: 50px;
+        }
+
+        .project-card:hover {
+            background:#0191ff;
+            transform: translateY(-4px); /* Effet hover sur les cartes de projets */
+        }
+
+        .project-card:nth-child(2) {
+            flex-direction: row;
+            gap: 40px;
+        }
+
+        .project-card:nth-child(2) .project-content h3 {
+            color: #ffffff;
+        }
+
+        .project-card:nth-child(2) .project-content p {
+            color:  #ffffff;
+        }
+
+        .project-image {
+            width: 40%;
+            min-height: 300px;
+            background: linear-gradient(135deg, #020617, #020617, #0F172A);  /* Personnalisation des visuels de projets : dégradé violet personnalisé */
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            color:  #ffffff;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .project-card:nth-child(2) .project-image img {
+            width: 12cm;
+            height: 12cm;
+            border-radius: 16px;
+        }
+
+        .project-card:first-child .project-image img {
+            width: 12cm;
+            height: 10cm;
+            border-radius: 16px;
+        }
+
+        .project-content {
+            flex: 1;
+        }
+
+        .project-content h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color:  #ffffff;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;            font-family: 'Poppins', sans-serif; /* Police pour les titres de projets */        }
+
+        .project-content p {
+            color:  #ffffff;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .project-link {
+            display: inline-block;
+            color:  #ffffff; 
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 1.05rem;
+        }
+
+        .project-link:hover {
+            background: #0191ff;
+            color: #ffffff;;  /* Hover avec couleur violet clair */
+        }
+
+        /* ===== CONTACT SECTION / FORM ===== */
+        .contact {
+            background-color: (135deg, #020617, #020617, #0F172A); 
+            padding: 120px 0;
+        }
+
+        .contact h2 {
+            text-align: center;
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 60px;
+            letter-spacing: -0.5px;
+            font-family: 'Poppins', sans-serif; /* Police pour le titre de contact */
+        }
+
+        .contact-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            /* TODO MARDI CSS : Vérifier que c'est du flexbox column */
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-weight: 500;
+            font-size: 1rem;
+            color: #ffffff;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 12px 16px;
+            border: 1px solid #0d0dcf;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none; 
+            border-color: (135deg, #020617, #020617, #0F172A);  /* Focus violet */
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-button {
+            background-color:  (135deg, #020617, #020617, #0F172A);  /* Palette violet */
+            color:  #ffffff;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 16px;
+        }
+
+        .submit-button:hover {
+            background: #0191ff;
+            background-color: (135deg, #020617, #020617, #0F172A);  /* Hover violet clair */
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: (135deg, #020617, #020617, #0F172A);
+            color:  #ffffff;
+            padding: 60px 0;
+            text-align: center;
+            border-top: 1px solid #ffffff;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color:  #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .footer-section p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .social-links a {
+            color:  #ffffff;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #ffffff;
+            color:  #f10000; /* Effet hover sur les liens sociaux */
+        }
+
+        .footer-bottom {
+            font-size: 0.85rem;
+            color: #ffffff;
+            padding-top: 40px;
+            border-top: 1px solid #ffffff;
+        }
+
+        /* ===== MEDIA QUERIES (RESPONSIVE) ===== */
+
+        /* Tablette (768px et moins) */
+        @media (max-width: 768px) {
+            /* TODO MARDI CSS : Navigation - passer à flex-direction: column; gap: 20px; */
+            .nav-links {
+                /* TODO MARDI CSS : Ajouter flex-direction: column; gap: 20px; */
+            }
+
+            /* TODO MARDI CSS : Hero - réduire h1 à 2.5rem */
+            .hero h1 {
+                /* TODO MARDI CSS : Ajouter font-size: 2.5rem; padding: 40px 0; */
+            }
+
+            /* TODO MARDI CSS : About - passer en colonne */
+            z.about-content {
+                /* TODO MARDI CSS : Ajouter flex-direction: column; gap: 40px; */
+            }
+
+            /* TODO MARDI CSS : Projects - adapter pour mobile */
+            .project-card {
+                /* TODO MARDI CSS : Ajouter flex-direction: column !important; gap: 20px; */
+            }
+
+            .project-image {
+                width: 100%;
+            }
+
+            /* TODO MARDI CSS : Section padding réduit */
+            .about, .skills, .projects, .contact {
+                /* TODO MARDI CSS : Ajouter padding: 80px 0; */
+            }
+        }
+
+     /* ===== MEDIA QUERIES (RESPONSIVE) ===== */
+
+/* Tablette (768px et moins) */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .project-card {
+        flex-direction: column !important;
+        gap: 20px;
+    }
+
+    .project-image {
+        width: 100%;
+    }
+
+    .about, .skills, .projects, .contact {
+        padding: 80px 0;
+    }
+}
+
+/* Mobile (480px et moins) */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .about-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .about-text p {
+        font-size: 1rem;
+    }
+
+    .skill-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .skill-card p {
+        font-size: 0.9rem;
+    }
+
+    .skills-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .skill-card {
+        min-width: 100%;
+    }
+
+    .project-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .project-content p {
+        font-size: 1rem;
+    }
+
+    .about, .skills, .projects, .contact {
+        padding: 60px 0;
+    }
+
+    .contact-form {
+        max-width: 100%;
+    }
+}
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: #ffffff;        /* BLANC */
+    font-size: 24px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #0071e3;        /* bleu au survol (optionnel) */
+    transform: translateY(-3px);
+}
+footer {
+    background-color: #1e2455;
+    padding: 40px;
+}
+
